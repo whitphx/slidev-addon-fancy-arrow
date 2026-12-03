@@ -42,7 +42,7 @@
     "oxfmt": "^0.80.0",
     "oxlint": "^1.95.0",
     "oxlint-tsgolint": "^7.0.2008",
-    "puppeteer-core": "^25.18.1",
+    "puppeteer-core": "^25.19.0",
     "vitest": "^5.1.1",
     "vue": "^3.5.46",
     "vue-router": "5.5.1"
