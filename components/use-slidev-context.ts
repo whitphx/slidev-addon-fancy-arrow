@@ -28,6 +28,8 @@ export function useIsPrintMode(): ComputedRef<boolean> {
   const route = useRoute() as ReturnType<typeof useRoute> | undefined;
   return computed(() => {
     // Track navigation because location.search is not reactive.
+    // The read itself is the point: it subscribes this computed to route changes.
+    // oxlint-disable-next-line typescript/no-meaningless-void-operator
     void route?.query;
     // Fixed navigation omits isPrintMode. Follow Slidev's URL-based detection (MIT; see LICENSE).
     // https://github.com/slidevjs/slidev/blob/v52.6.0/packages/client/composables/useNav.ts#L273-L284
