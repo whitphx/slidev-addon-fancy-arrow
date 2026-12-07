@@ -141,7 +141,7 @@ The dash pattern scales with `width`, and applies to the line only so that the a
 
 #### Stacking order
 
-Set `z-index` with a class or inline style on `<FancyArrow>` to draw its SVG above or below other positioned elements. The SVG inherits the wrapper's `z-index`.
+Set `z-index` with a class or inline style on `<FancyArrow>` to draw the arrow above or below other positioned elements. The arrow's SVG and its label both inherit the wrapper's `z-index`, so the label stays on top of the line.
 
 ```html
 <FancyArrow from="[data-id=anchor1]" to="[data-id=anchor2]" class="z-15" />

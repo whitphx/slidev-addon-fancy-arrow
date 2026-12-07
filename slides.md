@@ -593,10 +593,10 @@ The dash pattern scales with `width`, and applies to the line only so that the a
 
 # Stacking order
 
-Use a class or inline style to set the arrow SVG's `z-index`.
+Use a class or inline style to set the `z-index` of the arrow and its label.
 
 ```html
-<FancyArrow from="[data-id=stack-tail]" to="[data-id=stack-head]" class="z-15" />
+<FancyArrow from="[data-id=stack-tail]" to="[data-id=stack-head]" class="z-15" static />
 ```
 
 <div data-id="stack-tail" absolute left-20 bottom-20>Tail</div>
