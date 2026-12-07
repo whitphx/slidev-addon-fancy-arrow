@@ -28,6 +28,10 @@ That needs `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` as repository secr
 
 The build takes no `--base`, since Cloudflare serves the demo from the root of its domain rather than a subdirectory.
 
+## Contributors' pull requests
+
+When asked to fix, update or finish a pull request someone else opened, the changes go into that pull request. Never open a new pull request that copies its commits, even when you can't push to its branch, as with a pull request from a fork: a squash merge of the copy credits whoever opened the copy and drops the contributor from `main` and the release notes. If you can't push to the branch, stop and ask the maintainer. When the contributor allowed edits by maintainers, the maintainer can push your commits to it.
+
 ## Cloud sessions
 
 To look at a slide or export a PDF in a session with no browser, follow `.claude/skills/cloud-session-rendering/SKILL.md`.
