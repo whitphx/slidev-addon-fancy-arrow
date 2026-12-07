@@ -283,7 +283,6 @@ onUpdated(() => {
       :style="{ color: props.color }"
       style="
         position: absolute;
-        z-index: inherit;
         top: 0;
         left: 0;
         width: 1px;
@@ -299,7 +298,6 @@ onUpdated(() => {
       :class="{ 'animated-rough-arrow-content': animationEnabled }"
       :style="{
         position: 'absolute',
-        zIndex: 'inherit',
         left: `${textPosition.x}px`,
         top: `${textPosition.y}px`,
         transform: 'translate(-50%, -50%)',
