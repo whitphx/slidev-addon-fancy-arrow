@@ -39,7 +39,7 @@
     "husky": "^9.1.7",
     "lint-staged": "^17.6.3",
     "markdown-it": "^14.3.3",
-    "oxfmt": "^0.80.0",
+    "oxfmt": "^0.81.0",
     "oxlint": "^1.96.0",
     "oxlint-tsgolint": "^7.0.2009",
     "puppeteer-core": "^26.0.0",
