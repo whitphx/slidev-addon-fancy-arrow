@@ -48,6 +48,10 @@ See also: https://sli.dev/guide/theme-addon#use-addon
 <FancyArrow from="[data-id=anchor1]@bottom" to="[data-id=anchor2]@top" />
 ```
 
+The selector can be any valid CSS selector. It is matched only inside the slide that contains the `<FancyArrow>`, and the first matching element on that slide is used. So a value such as `data-id="anchor1"` only has to be unique within one slide: other slides can reuse it, and an arrow never snaps to an element on another slide, even when Slidev renders several slides at once (presenter mode, overview, export).
+
+We use `data-id` rather than `id` in these examples because HTML requires an `id` to be unique in the whole document, and Slidev puts several slides, or several copies of the same slide (presenter mode shows the current slide and the next one), in one document. An `id` selector such as `#anchor1` would still snap to the right element, because the lookup is scoped to the slide, but the duplicated IDs make the document invalid and can confuse anything else that looks IDs up across the whole page, such as `document.getElementById()`, `#anchor` links or `#id` CSS rules.
+
 #### Snap to a line of a code block
 
 A line specifier `{n}` after the selector snaps to a line of the code block the selector matches, instead of to the code block as a whole. Lines are counted from `1`, the same way Slidev's own [line highlighting](https://sli.dev/features/line-highlighting) counts them.

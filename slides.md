@@ -133,8 +133,8 @@ the demo and docs!
 
 <div m-2 text-sm>
 
-You can pass any valid CSS selector to `q1` and `q2` to specify the elements to snap to. `FancyArrow` will snap to the first element that matches the selector in the same page.
-Using ID is not recommended because each component is rendered twice in the presenter mode and IDs will not be unique in such a case.
+You can pass any valid CSS selector to `q1` and `q2` to specify the elements to snap to. `FancyArrow` snaps to the first match inside its own slide, so a `data-id` only has to be unique within a slide.
+`data-id` is preferred to `id` because Slidev renders several slides (or copies of one, e.g. in presenter mode) in one document, where duplicate IDs make the HTML invalid.
 </div>
 
 ---
