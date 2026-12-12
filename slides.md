@@ -4,47 +4,47 @@
 
 <h2>
 Slidev addon for drawing arrows with<br>
-<span v-mark.orange="1" data-id="fancy-styles">fancy styles</span> and <span v-mark.green="1" data-id="intuitive-positioning">intuitive positioning</span>.
+<span v-mark.orange="1" class="js-fancy-styles">fancy styles</span> and <span v-mark.green="1" class="js-intuitive-positioning">intuitive positioning</span>.
 </h2>
 
 <div mt-20>
 
-<span data-id="rough-js">Powered by [Rough.js](https://roughjs.com).</span>
+<span class="js-rough-js">Powered by [Rough.js](https://roughjs.com).</span>
 
 </div>
 
-<FancyArrow from="[data-id=rough-js]@top" to="[data-id=fancy-styles]@bottom" color="orange" width="3" arc="-0.3" seed="1" roughness="2" duration="500" delay="0" />
+<FancyArrow from=".js-rough-js@top" to=".js-fancy-styles@bottom" color="orange" width="3" arc="-0.3" seed="1" roughness="2" duration="500" delay="0" />
 
 <div absolute left-80 top-90>
 <p>
-    <code data-id="snap-sample">Snapped to an element</code>
+    <code class="js-snap-sample">Snapped to an element</code>
 </p>
 
 <p>
-    <code data-id="abspos-sample">or an absolute position</code>
+    <code class="js-abspos-sample">or an absolute position</code>
 </p>
 </div>
 
-<FancyArrow from="[data-id=intuitive-positioning]@bottom" to="[data-id=snap-sample]@top" color="green" width="3" arc="-0.3" seed="1" roughness="2" duration="500" delay="500" />
+<FancyArrow from=".js-intuitive-positioning@bottom" to=".js-snap-sample@top" color="green" width="3" arc="-0.3" seed="1" roughness="2" duration="500" delay="500" />
 
-<FancyArrow from="[data-id=abspos-sample]@topright" to="(800,500)" color="blue" width="3" arc="0.3" seed="1" roughness="2" duration="500" delay="1000" />
+<FancyArrow from=".js-abspos-sample@topright" to="(800,500)" color="blue" width="3" arc="0.3" seed="1" roughness="2" duration="500" delay="1000" />
 
 <div absolute w="1px" h="100%" left="800px" top="0" bg="gray" opacity="0.5" translate-x="-50%"></div>
 <div absolute h="1px" w="100%" left="0" top="500px" bg="gray" opacity="0.5" translate-y="-50%"></div>
 
-<div absolute right-10 top="50%" translate-y="-50%" text-6xl data-id="github">
+<div absolute right-10 top="50%" translate-y="-50%" text-6xl class="js-github">
 
 [<octicon-mark-github-24 />](https://github.com/whitphx/slidev-addon-fancy-arrow)
 
 </div>
 
-<FancyArrow from="[data-id=check-out]@bottomright" to="[data-id=github]@topleft" color="gray" arc="0.2" width="3" seed="1" roughness="2" >
+<FancyArrow from=".js-check-out@bottomright" to=".js-github@topleft" color="gray" arc="0.2" width="3" seed="1" roughness="2" >
 <span text-nowrap v-mark.gray="1">
 the demo and docs!
 </span>
 </FancyArrow>
 
-<div data-id="check-out" absolute right-50 top-20 text-2xl>
+<div class="js-check-out" absolute right-50 top-20 text-2xl>
 
 [Check out](https://slidev-addon-fancy-arrow.pages.dev/)
 
@@ -85,21 +85,21 @@ the demo and docs!
 
 ### Snapped to elements
 
-<code data-id="anchor1" absolute left-380px top-180px>data-id=anchor1</code>
-<code data-id="anchor2" absolute left-420px top-260px>data-id=anchor2</code>
+<code class="js-anchor1" absolute left-380px top-180px>.js-anchor1</code>
+<code class="js-anchor2" absolute left-420px top-260px>.js-anchor2</code>
 <FancyArrow
-    q1="[data-id=anchor1]"
-    q2="[data-id=anchor2]"
+    q1=".js-anchor1"
+    q2=".js-anchor2"
 />
 
 <div grow-1><!-- Placeholder--></div>
 
 ```html
-<code data-id="anchor1" absolute left-380px top-180px>data-id=anchor1</code>
-<code data-id="anchor2" absolute left-420px top-260px>data-id=anchor2</code>
+<code class="js-anchor1" absolute left-380px top-180px>.js-anchor1</code>
+<code class="js-anchor2" absolute left-420px top-260px>.js-anchor2</code>
 <FancyArrow
-    q1="[data-id=anchor1]"
-    q2="[data-id=anchor2]"
+    q1=".js-anchor1"
+    q2=".js-anchor2"
 />
 ```
 
@@ -109,9 +109,9 @@ the demo and docs!
 
 ### Mixed
 
-<code data-id="anchor3" absolute left-680px top-180px>data-id=anchor3</code>
+<code class="js-anchor3" absolute left-680px top-180px>.js-anchor3</code>
 <FancyArrow
-    q1="[data-id=anchor3]"
+    q1=".js-anchor3"
     x2="800"
     y2="280"
 />
@@ -119,9 +119,9 @@ the demo and docs!
 <div grow-1><!-- Placeholder--></div>
 
 ```html
-<code data-id="anchor3" absolute left-680px top-180px>data-id=anchor3</code>
+<code class="js-anchor3" absolute left-680px top-180px>.js-anchor3</code>
 <FancyArrow
-    q1="[data-id=anchor3]"
+    q1=".js-anchor3"
     x2="800"
     y2="280"
 />
@@ -134,14 +134,14 @@ the demo and docs!
 <div m-2 text-sm>
 
 You can pass any valid CSS selector to `q1` and `q2` to specify the elements to snap to. The target element is searched within the slide.
-`data-id` is preferred to `id` because the slide can be mounted in several places at once, such as in presenter mode and in export/print mode.
+A class such as `.js-anchor1` is preferred to `id` because the slide can be mounted in several places at once, such as in presenter mode and in export/print mode. The `js-` prefix just keeps it apart from styling classes.
 </div>
 
 ---
 
 # Anchor point
 
-<div absolute left="50%" top-45 translate-x="-50%" w-100 h-30 border="~ gray/50 rounded-lg" overflow-hidden data-id="anchor-example">
+<div absolute left="50%" top-45 translate-x="-50%" w-100 h-30 border="~ gray/50 rounded-lg" overflow-hidden class="js-anchor-example">
 
 <code bg-gray:10 p-1 min-w-25 text-center rounded-md absolute left="50%" top="50%" translate-x="-50%" translate-y="-50%">center</code>
 
@@ -181,21 +181,21 @@ You can pass any valid CSS selector to `q1` and `q2` to specify the elements to 
 
 <FancyArrow
     x1="0" y1="0"
-    q2="[data-id=anchor-example]"
+    q2=".js-anchor-example"
     pos2="left"
     color="red" arc="-0.4"
 />
 
 <FancyArrow
     x1="0" y1="0"
-    q2="[data-id=anchor-example]"
+    q2=".js-anchor-example"
     pos2="center"
     color="red" arc="-0.4"
 />
 
 <FancyArrow
     x1="0" y1="0"
-    q2="[data-id=anchor-example]"
+    q2=".js-anchor-example"
     pos2="bottomright"
     color="red" arc="-0.4"
 />
@@ -211,7 +211,7 @@ Use `pos1` and `pos2` to specify the anchor point on the snapped elements.
 ```html {4}
 <FancyArrow
     x1="0" y1="0"
-    q2="[data-id=anchor-example]"
+    q2=".js-anchor-example"
     pos2="left"
     color="red" arc="-0.4"
 />
@@ -220,7 +220,7 @@ Use `pos1` and `pos2` to specify the anchor point on the snapped elements.
 ```html {4}
 <FancyArrow
     x1="0" y1="0"
-    q2="[data-id=anchor-example]"
+    q2=".js-anchor-example"
     pos2="center"
     color="red" arc="-0.4"
 />
@@ -229,7 +229,7 @@ Use `pos1` and `pos2` to specify the anchor point on the snapped elements.
 ```html {4}
 <FancyArrow
     x1="0" y1="0"
-    q2="[data-id=anchor-example]"
+    q2=".js-anchor-example"
     pos2="bottomright"
     color="red" arc="-0.4"
 />
@@ -267,21 +267,21 @@ Use `pos1` and `pos2` to specify the anchor point on the snapped elements.
 
 ### Snapped to elements
 
-<code data-id="anchor1" absolute left-380px top-180px>data-id=anchor1</code>
-<code data-id="anchor2" absolute left-420px top-260px>data-id=anchor2</code>
+<code class="js-anchor1" absolute left-380px top-180px>.js-anchor1</code>
+<code class="js-anchor2" absolute left-420px top-260px>.js-anchor2</code>
 <FancyArrow
-    from="[data-id=anchor1]"
-    to="[data-id=anchor2]"
+    from=".js-anchor1"
+    to=".js-anchor2"
 />
 
 <div grow-1><!-- Placeholder--></div>
 
 ```html
-<code data-id="anchor1" absolute left-380px top-180px>data-id=anchor1</code>
-<code data-id="anchor2" absolute left-420px top-260px>data-id=anchor2</code>
+<code class="js-anchor1" absolute left-380px top-180px>.js-anchor1</code>
+<code class="js-anchor2" absolute left-420px top-260px>.js-anchor2</code>
 <FancyArrow
-    from="[data-id=anchor1]"
-    to="[data-id=anchor2]"
+    from=".js-anchor1"
+    to=".js-anchor2"
 />
 ```
 
@@ -291,21 +291,21 @@ Use `pos1` and `pos2` to specify the anchor point on the snapped elements.
 
 ### With snapped points
 
-<code data-id="anchor3" absolute left-680px top-180px>data-id=anchor3</code>
-<code data-id="anchor4" absolute left-680px top-260px>data-id=anchor4</code>
+<code class="js-anchor3" absolute left-680px top-180px>.js-anchor3</code>
+<code class="js-anchor4" absolute left-680px top-260px>.js-anchor4</code>
 <FancyArrow
-    from="[data-id=anchor3]@bottom"
-    to="[data-id=anchor4]@top"
+    from=".js-anchor3@bottom"
+    to=".js-anchor4@top"
 />
 
 <div grow-1><!-- Placeholder--></div>
 
 ```html
-<code data-id="anchor3" absolute left-680px top-180px>data-id=anchor3</code>
-<code data-id="anchor4" absolute left-680px top-260px>data-id=anchor4</code>
+<code class="js-anchor3" absolute left-680px top-180px>.js-anchor3</code>
+<code class="js-anchor4" absolute left-680px top-260px>.js-anchor4</code>
 <FancyArrow
-    from="[data-id=anchor3]@bottom"
-    to="[data-id=anchor4]@top"
+    from=".js-anchor3@bottom"
+    to=".js-anchor4@top"
 />
 ```
 
@@ -596,17 +596,17 @@ The dash pattern scales with `width`, and applies to the line only so that the a
 Use a class or inline style to set the `z-index` of the arrow and its label.
 
 ```html
-<FancyArrow from="[data-id=stack-tail]" to="[data-id=stack-head]" class="z-15" static />
+<FancyArrow from=".js-stack-tail" to=".js-stack-head" class="z-15" static />
 ```
 
-<div data-id="stack-tail" absolute left-20 bottom-20>Tail</div>
+<div class="js-stack-tail" absolute left-20 bottom-20>Tail</div>
 
 <div class="absolute right-20 bottom-15 p-10 border bg-red-500 z-10">
 Wrapper with <code>z-10</code>
-<div data-id="stack-head">Head</div>
+<div class="js-stack-head">Head</div>
 </div>
 
-<FancyArrow from="[data-id=stack-tail]" to="[data-id=stack-head]" class="z-15" static />
+<FancyArrow from=".js-stack-tail" to=".js-stack-head" class="z-15" static />
 
 ---
 
@@ -711,16 +711,16 @@ Wrapper with <code>z-10</code>
 
 # Arc
 
-<code data-id="arc-start" absolute left-300px top-100px style="transform: translate(-50%, -50%);">\[data-id=arc-start\]</code>
-<code data-id="arc-end" absolute left-300px top-400px style="transform: translate(-50%, -50%);">\[data-id=arc-end\]</code>
+<code class="js-arc-start" absolute left-300px top-100px style="transform: translate(-50%, -50%);">.js-arc-start</code>
+<code class="js-arc-end" absolute left-300px top-400px style="transform: translate(-50%, -50%);">.js-arc-end</code>
 
-<FancyArrow arc="1.5" q1="[data-id=arc-start]" pos1="bottom" q2="[data-id=arc-end]" pos2="top" color="red" />
-<FancyArrow arc="1.0" q1="[data-id=arc-start]" pos1="bottom" q2="[data-id=arc-end]" pos2="top" color="orange" />
-<FancyArrow arc="0.5" q1="[data-id=arc-start]" pos1="bottom" q2="[data-id=arc-end]" pos2="top" color="yellow" />
-<FancyArrow arc="0.0" q1="[data-id=arc-start]" pos1="bottom" q2="[data-id=arc-end]" pos2="top" color="green" />
-<FancyArrow arc="-0.5" q1="[data-id=arc-start]" pos1="bottom" q2="[data-id=arc-end]" pos2="top" color="blue" />
-<FancyArrow arc="-1.0" q1="[data-id=arc-start]" pos1="bottom" q2="[data-id=arc-end]" pos2="top" color="purple" />
-<FancyArrow arc="-1.5" q1="[data-id=arc-start]" pos1="bottom" q2="[data-id=arc-end]" pos2="top" color="pink" />
+<FancyArrow arc="1.5" q1=".js-arc-start" pos1="bottom" q2=".js-arc-end" pos2="top" color="red" />
+<FancyArrow arc="1.0" q1=".js-arc-start" pos1="bottom" q2=".js-arc-end" pos2="top" color="orange" />
+<FancyArrow arc="0.5" q1=".js-arc-start" pos1="bottom" q2=".js-arc-end" pos2="top" color="yellow" />
+<FancyArrow arc="0.0" q1=".js-arc-start" pos1="bottom" q2=".js-arc-end" pos2="top" color="green" />
+<FancyArrow arc="-0.5" q1=".js-arc-start" pos1="bottom" q2=".js-arc-end" pos2="top" color="blue" />
+<FancyArrow arc="-1.0" q1=".js-arc-start" pos1="bottom" q2=".js-arc-end" pos2="top" color="purple" />
+<FancyArrow arc="-1.5" q1=".js-arc-start" pos1="bottom" q2=".js-arc-end" pos2="top" color="pink" />
 
 <Arrow x1="50" y1="450" x2="550" y2="450" />
 
@@ -736,16 +736,16 @@ Wrapper with <code>z-10</code>
 <div absolute right-0 top-30 w-100>
 
 ```html
-<code data-id="arc-start" absolute left-300px top-400px style="transform: translate(-50%, -50%);">#arc-start</code>
-<code data-id="arc-end" absolute left-300px top-100px style="transform: translate(-50%, -50%);">#arc-end</code>
+<code class="js-arc-start" absolute left-300px top-400px style="transform: translate(-50%, -50%);">.js-arc-start</code>
+<code class="js-arc-end" absolute left-300px top-100px style="transform: translate(-50%, -50%);">.js-arc-end</code>
 
-<FancyArrow arc="1.5" q1="[data-id=arc-start]" q2="[data-id=arc-end]" color="red" />
-<FancyArrow arc="1.0" q1="[data-id=arc-start]" q2="[data-id=arc-end]" color="orange" />
-<FancyArrow arc="0.5" q1="[data-id=arc-start]" q2="[data-id=arc-end]" color="yellow" />
-<FancyArrow arc="0.0" q1="[data-id=arc-start]" q2="[data-id=arc-end]" color="green" />
-<FancyArrow arc="-0.5" q1="[data-id=arc-start]" q2="[data-id=arc-end]" color="blue" />
-<FancyArrow arc="-1.0" q1="[data-id=arc-start]" q2="[data-id=arc-end]" color="purple" />
-<FancyArrow arc="-1.5" q1="[data-id=arc-start]" q2="[data-id=arc-end]" color="pink" />
+<FancyArrow arc="1.5" q1=".js-arc-start" q2=".js-arc-end" color="red" />
+<FancyArrow arc="1.0" q1=".js-arc-start" q2=".js-arc-end" color="orange" />
+<FancyArrow arc="0.5" q1=".js-arc-start" q2=".js-arc-end" color="yellow" />
+<FancyArrow arc="0.0" q1=".js-arc-start" q2=".js-arc-end" color="green" />
+<FancyArrow arc="-0.5" q1=".js-arc-start" q2=".js-arc-end" color="blue" />
+<FancyArrow arc="-1.0" q1=".js-arc-start" q2=".js-arc-end" color="purple" />
+<FancyArrow arc="-1.5" q1=".js-arc-start" q2=".js-arc-end" color="pink" />
 ```
 
 </div>
@@ -825,40 +825,40 @@ Wrapper with <code>z-10</code>
 <div h-40>
     <img
         src="https://images.unsplash.com/photo-1513407030348-c983a97b98d8?q=80&w=1920&auto=format&fit=crop"
-        data-id="snapped-image"
+        class="js-snapped-image"
         m-auto
         max-h="100%"
     />
 </div>
 
-<span data-id="label-tower" text-6xl absolute left-40 top-30>🗼</span>
+<span class="js-label-tower" text-6xl absolute left-40 top-30>🗼</span>
 
 <FancyArrow
-    to="[data-id=snapped-image]@(20%,50%)"
-    from="[data-id=label-tower]"
+    to=".js-snapped-image@(20%,50%)"
+    from=".js-label-tower"
     arc="0.3"
     color="red"
 />
 
-<span data-id="label-house" text-6xl absolute right-40 top-30>🏘️</span>
+<span class="js-label-house" text-6xl absolute right-40 top-30>🏘️</span>
 
 <FancyArrow
-    to="[data-id=snapped-image]@(100,120)"
-    from="[data-id=label-house]"
+    to=".js-snapped-image@(100,120)"
+    from=".js-label-house"
     arc="-0.3"
     color="purple"
 />
 
 ```html {2,8}
 <FancyArrow
-    to="[data-id=snapped-image]@(20%,50%)"
-    from="[data-id=label-tower]"
+    to=".js-snapped-image@(20%,50%)"
+    from=".js-label-tower"
     arc="0.3"
     color="red"
 />
 <FancyArrow
-    to="[data-id=snapped-image]@(100,120)"
-    from="[data-id=label-house]"
+    to=".js-snapped-image@(100,120)"
+    from=".js-label-house"
     arc="-0.3"
     color="purple"
 />
@@ -932,7 +932,7 @@ Wrapper with <code>z-10</code>
 
 <div>
 
-```js {*}{'data-id':'code-block'}
+```js {*}{class:'js-code-block'}
 for(let i = 1; i <= 100; i++) {
   if(i % 15 === 0) {
     console.log( "FizzBuzz" );
@@ -949,29 +949,29 @@ for(let i = 1; i <= 100; i++) {
 
 <div>
 
-<div data-id="description-loop" p-2>Loop `i` from `1` to `100`</div>
-<div data-id="description-15" p-2>Print "FizzBuzz" if `i` is divided by `3` and `5`</div>
-<div data-id="description-5" p-2>Print "Buzz" if `i` is divided by `5`</div>
-<div data-id="description-3" p-2>Print "Fizz" if `i` is divided by `3`</div>
-<div data-id="description-else" p-2>Otherwise, print `i`</div>
+<div class="js-description-loop" p-2>Loop `i` from `1` to `100`</div>
+<div class="js-description-15" p-2>Print "FizzBuzz" if `i` is divided by `3` and `5`</div>
+<div class="js-description-5" p-2>Print "Buzz" if `i` is divided by `5`</div>
+<div class="js-description-3" p-2>Print "Fizz" if `i` is divided by `3`</div>
+<div class="js-description-else" p-2>Otherwise, print `i`</div>
 
 </div>
 
 </div>
 
-<FancyArrow from="[data-id=description-loop]@left" to="[data-id=code-block]{1}@right" />
-<FancyArrow from="[data-id=description-15]@left" to="[data-id=code-block]{3}@right" color="orange" />
-<FancyArrow from="[data-id=description-5]@left" to="[data-id=code-block]{5}@right" color="yellow" />
-<FancyArrow from="[data-id=description-3]@left" to="[data-id=code-block]{7}@right" color="green" />
-<FancyArrow from="[data-id=description-else]@left" to="[data-id=code-block]{9}@right" color="cyan" />
+<FancyArrow from=".js-description-loop@left" to=".js-code-block{1}@right" />
+<FancyArrow from=".js-description-15@left" to=".js-code-block{3}@right" color="orange" />
+<FancyArrow from=".js-description-5@left" to=".js-code-block{5}@right" color="yellow" />
+<FancyArrow from=".js-description-3@left" to=".js-code-block{7}@right" color="green" />
+<FancyArrow from=".js-description-else@left" to=".js-code-block{9}@right" color="cyan" />
 
 
 ```html
-<FancyArrow to="[data-id=code-block]{1}@right" from="[data-id=description-loop]@left" />
-<FancyArrow to="[data-id=code-block]{3}@right" from="[data-id=description-15]@left" color="orange" />
-<FancyArrow to="[data-id=code-block]{5}@right" from="[data-id=description-5]@left" color="yellow" />
-<FancyArrow to="[data-id=code-block]{7}@right" from="[data-id=description-3]@left" color="green" />
-<FancyArrow to="[data-id=code-block]{9}@right" from="[data-id=description-else]@left" color="cyan" />
+<FancyArrow to=".js-code-block{1}@right" from=".js-description-loop@left" />
+<FancyArrow to=".js-code-block{3}@right" from=".js-description-15@left" color="orange" />
+<FancyArrow to=".js-code-block{5}@right" from=".js-description-5@left" color="yellow" />
+<FancyArrow to=".js-code-block{7}@right" from=".js-description-3@left" color="green" />
+<FancyArrow to=".js-code-block{9}@right" from=".js-description-else@left" color="cyan" />
 ```
 
 ---
@@ -984,7 +984,7 @@ for(let i = 1; i <= 100; i++) {
 
 <div>
 
-```py {*}{'data-id':'lines-demo'}
+```py {*}{class:'js-lines-demo'}
 def fizzbuzz(n):
     if n % 15 == 0:
         return "FizzBuzz"
@@ -997,27 +997,27 @@ def fizzbuzz(n):
 
 <div text-sm>
 
-<div data-id="lines-desc-1" p-2>`{1}` — one line</div>
-<div data-id="lines-desc-2" p-2>`{2-5}` — a range of lines</div>
-<div data-id="lines-desc-3" p-2>`{6}@bottomright` — a line with an anchor point</div>
+<div class="js-lines-desc-1" p-2>`{1}` — one line</div>
+<div class="js-lines-desc-2" p-2>`{2-5}` — a range of lines</div>
+<div class="js-lines-desc-3" p-2>`{6}@bottomright` — a line with an anchor point</div>
 
 </div>
 
 </div>
 
-<FancyArrow from="[data-id=lines-desc-1]@left" to="[data-id=lines-demo]{1}@right" />
-<FancyArrow from="[data-id=lines-desc-2]@left" to="[data-id=lines-demo]{2-5}" color="orange" />
-<FancyArrow from="[data-id=lines-desc-3]@left" to="[data-id=lines-demo]{6}@bottomright" color="green" arc="0.2" />
+<FancyArrow from=".js-lines-desc-1@left" to=".js-lines-demo{1}@right" />
+<FancyArrow from=".js-lines-desc-2@left" to=".js-lines-demo{2-5}" color="orange" />
+<FancyArrow from=".js-lines-desc-3@left" to=".js-lines-demo{6}@bottomright" color="green" arc="0.2" />
 
 ```html
-<FancyArrow from="[data-id=lines-desc-1]@left" to="[data-id=lines-demo]{1}@right" />
-<FancyArrow from="[data-id=lines-desc-2]@left" to="[data-id=lines-demo]{2-5}" color="orange" />
-<FancyArrow from="[data-id=lines-desc-3]@left" to="[data-id=lines-demo]{6}@bottomright" color="green" arc="0.2" />
+<FancyArrow from=".js-lines-desc-1@left" to=".js-lines-demo{1}@right" />
+<FancyArrow from=".js-lines-desc-2@left" to=".js-lines-demo{2-5}" color="orange" />
+<FancyArrow from=".js-lines-desc-3@left" to=".js-lines-demo{6}@bottomright" color="green" arc="0.2" />
 ```
 
 <div m-2 text-sm>
 
-A line specifier on its own, like `to="{3}"`, takes the first code block on the slide, and the long form `q2="[data-id=code]" line2="3"` does the same as `to="[data-id=code]{3}"`.
+A line specifier on its own, like `to="{3}"`, takes the first code block on the slide, and the long form `q2=".js-code" line2="3"` does the same as `to=".js-code{3}"`.
 </div>
 
 ---
@@ -1026,23 +1026,23 @@ transition: slide-left
 
 # Demo: animated arrows
 
-<img v-click="1" src="https://sli.dev/logo.svg" w-20 data-id="slidev-logo" absolute top-25 left-20 v-motion :initial="{x: -80, y: -80}" :enter="{x: 0, y: 0}" />
-<img v-click="1" src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Markdown-mark.svg/250px-Markdown-mark.svg.png" w-30 data-id="markdown-mark" absolute top-30 right-25 v-motion :initial="{x: +80, y: -80}" :enter="{x: 0, y: 0}"/>
-<img v-click="1" src="https://github.com/vuejs/art/blob/master/logo.png?raw=true" w-30 data-id="vue-mark" absolute bottom-10 right-120 v-motion :initial="{x: +30, y: +80}" :enter="{x: 0, y: 0}"/>
+<img v-click="1" src="https://sli.dev/logo.svg" w-20 class="js-slidev-logo" absolute top-25 left-20 v-motion :initial="{x: -80, y: -80}" :enter="{x: 0, y: 0}" />
+<img v-click="1" src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Markdown-mark.svg/250px-Markdown-mark.svg.png" w-30 class="js-markdown-mark" absolute top-30 right-25 v-motion :initial="{x: +80, y: -80}" :enter="{x: 0, y: 0}"/>
+<img v-click="1" src="https://github.com/vuejs/art/blob/master/logo.png?raw=true" w-30 class="js-vue-mark" absolute bottom-10 right-120 v-motion :initial="{x: +30, y: +80}" :enter="{x: 0, y: 0}"/>
 
-<FancyArrow v-click="1" q1="[data-id=slidev-logo]" pos1="bottom" q2="[data-id=slidev-text]" pos2="bottomleft" color="cyan" width="4" roughness="3" arc="-0.3" seed="1" />
-<FancyArrow v-click="1" q1="[data-id=markdown-mark]" pos1="bottom" q2="[data-id=markdown-text]" pos2="bottomright" color="gray" width="4" roughness="2" arc="0.3" seed="1" />
-<FancyArrow v-click="1" q1="[data-id=vue-mark]" pos1="top" q2="[data-id=vue-text]" pos2="bottom" color="teal" width="4" roughness="2" arc="0.3" seed="1" />
+<FancyArrow v-click="1" q1=".js-slidev-logo" pos1="bottom" q2=".js-slidev-text" pos2="bottomleft" color="cyan" width="4" roughness="3" arc="-0.3" seed="1" />
+<FancyArrow v-click="1" q1=".js-markdown-mark" pos1="bottom" q2=".js-markdown-text" pos2="bottomright" color="gray" width="4" roughness="2" arc="0.3" seed="1" />
+<FancyArrow v-click="1" q1=".js-vue-mark" pos1="top" q2=".js-vue-text" pos2="bottom" color="teal" width="4" roughness="2" arc="0.3" seed="1" />
 
 <div w="2/3" m-auto mt-40>
-    <span data-id="slidev-text" v-mark.cyan="1">Slidev</span> <sub top--1>(slide + dev, /slaɪdɪv/)</sub> is a web-based slides maker and presenter. It's designed for developers to focus on writing content in <span data-id="markdown-text" v-mark.gray="1">Markdown</span>. With the power of web technologies like <span data-id="vue-text" v-mark.teal="1">Vue</span>, you are able to deliver pixel-perfect designs with interactive demos to your presentation.
+    <span class="js-slidev-text" v-mark.cyan="1">Slidev</span> <sub top--1>(slide + dev, /slaɪdɪv/)</sub> is a web-based slides maker and presenter. It's designed for developers to focus on writing content in <span class="js-markdown-text" v-mark.gray="1">Markdown</span>. With the power of web technologies like <span class="js-vue-text" v-mark.teal="1">Vue</span>, you are able to deliver pixel-perfect designs with interactive demos to your presentation.
 </div>
 
 ---
 
 # Demo: works with slide transitions
 
-<span data-id="demo-text" absolute top-50 left-80>
+<span class="js-demo-text" absolute top-50 left-80>
 Lorem ipsum dolor sit amet
 </span>
 
@@ -1053,7 +1053,7 @@ to="(200,200)"
 
 <FancyArrow
 from="(200,100)"
-to="[data-id=demo-text]"
+to=".js-demo-text"
 />
 
 ---
@@ -1061,23 +1061,23 @@ to="[data-id=demo-text]"
 # Demo: arrows snapped to animated elements
 
 <div v-click p-8>
-    <span data-id="foo">Foo</span>
+    <span class="js-foo">Foo</span>
 </div>
 
 <div :class="$clicks === 0 ? 'translate-y--16' : ''" p-8>
-    <span data-id="bar">Bar</span>
+    <span class="js-bar">Bar</span>
 </div>
 
-<FancyArrow v-click="1" forward:delay-100 q1="[data-id=foo]" pos1="bottomright" q2="[data-id=bar]" pos2="topright" color="red" width="2" arc="0.3" seed="1" roughness="2" >Hey</FancyArrow>
-<FancyArrow v-click="1" forward:delay-100 q2="[data-id=foo]" pos2="bottomleft" q1="[data-id=bar]" pos1="topleft" color="red" width="2" arc="0.3" seed="1" roughness="2" >
+<FancyArrow v-click="1" forward:delay-100 q1=".js-foo" pos1="bottomright" q2=".js-bar" pos2="topright" color="red" width="2" arc="0.3" seed="1" roughness="2" >Hey</FancyArrow>
+<FancyArrow v-click="1" forward:delay-100 q2=".js-foo" pos2="bottomleft" q1=".js-bar" pos1="topleft" color="red" width="2" arc="0.3" seed="1" roughness="2" >
     <span text-red>Ahoy</span>
 </FancyArrow>
 
 <div v-click p-8 :class="$clicks === 0 ? 'translate-y--32' : $clicks === 1 ? 'translate-y--16' : ''">
-    <span data-id="baz">Baz</span>
+    <span class="js-baz">Baz</span>
 </div>
 
-<FancyArrow v-click="2" forward:delay-100 q1="[data-id=bar]" pos1="bottomright" q2="[data-id=baz]" pos2="topright" color="green" width="2" arc="0.3" seed="1" roughness="2" >
+<FancyArrow v-click="2" forward:delay-100 q1=".js-bar" pos1="bottomright" q2=".js-baz" pos2="topright" color="green" width="2" arc="0.3" seed="1" roughness="2" >
     <span text-green v-mark.green="2">Hola!</span>
 </FancyArrow>
 
@@ -1087,7 +1087,7 @@ clicks: 4
 
 # Demo: dynamic positions
 
-<div absolute left="50%" top="50%" translate-x="-50%" translate-y="-50%" data-id="center-anchor"></div>
-<div absolute right-10 top="50%" translate-x="-50%" translate-y="-50%" data-id="right-anchor">Anchor</div>
+<div absolute left="50%" top="50%" translate-x="-50%" translate-y="-50%" class="js-center-anchor"></div>
+<div absolute right-10 top="50%" translate-x="-50%" translate-y="-50%" class="js-right-anchor">Anchor</div>
 
-<FancyArrow q1="[data-id=center-anchor]" :x2="$clicks % 2 === 0 ? 100 : 900" :y2="$clicks / 2 < 1 ? 100 : 500" :q2="$clicks > 3 ? '[data-id=right-anchor]' : undefined" />
+<FancyArrow q1=".js-center-anchor" :x2="$clicks % 2 === 0 ? 100 : 900" :y2="$clicks / 2 < 1 ? 100 : 500" :q2="$clicks > 3 ? '.js-right-anchor' : undefined" />
