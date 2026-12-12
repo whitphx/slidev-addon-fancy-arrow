@@ -133,8 +133,8 @@ the demo and docs!
 
 <div m-2 text-sm>
 
-You can pass any valid CSS selector to `q1` and `q2` to specify the elements to snap to. `FancyArrow` will snap to the first element that matches the selector in the same page.
-Using ID is not recommended because each component is rendered twice in the presenter mode and IDs will not be unique in such a case.
+You can pass any valid CSS selector to `q1` and `q2` to specify the elements to snap to. The target element is searched within the slide.
+`data-id` is preferred to `id` because the slide can be mounted in several places at once, such as in presenter mode and in export/print mode.
 </div>
 
 ---

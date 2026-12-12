@@ -48,6 +48,10 @@ See also: https://sli.dev/guide/theme-addon#use-addon
 <FancyArrow from="[data-id=anchor1]@bottom" to="[data-id=anchor2]@top" />
 ```
 
+The selector can be any valid CSS selector, and the target element is searched within the slide that contains the `<FancyArrow>`.
+
+`data-id` is preferred to `id` because the same slide can be mounted in several places at once, such as in presenter mode and in export/print mode, so an `id` would not be unique in the page.
+
 #### Snap to a line of a code block
 
 A line specifier `{n}` after the selector snaps to a line of the code block the selector matches, instead of to the code block as a whole. Lines are counted from `1`, the same way Slidev's own [line highlighting](https://sli.dev/features/line-highlighting) counts them.
