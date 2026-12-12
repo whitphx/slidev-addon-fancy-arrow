@@ -42,35 +42,37 @@ See also: https://sli.dev/guide/theme-addon#use-addon
 #### Bind to elements via selectors
 
 ```html
-<div data-id="anchor1" m-8>anchor1</div>
-<div data-id="anchor2" m-8>anchor2</div>
-<FancyArrow from="[data-id=anchor1]" to="[data-id=anchor2]" />
-<FancyArrow from="[data-id=anchor1]@bottom" to="[data-id=anchor2]@top" />
+<div class="js-anchor1" m-8>anchor1</div>
+<div class="js-anchor2" m-8>anchor2</div>
+<FancyArrow from=".js-anchor1" to=".js-anchor2" />
+<FancyArrow from=".js-anchor1@bottom" to=".js-anchor2@top" />
 ```
 
 The selector can be any valid CSS selector, and the target element is searched within the slide that contains the `<FancyArrow>`.
 
-`data-id` is preferred to `id` because the same slide can be mounted in several places at once, such as in presenter mode and in export/print mode, so an `id` would not be unique in the page.
+A class is preferred to `id` because the same slide can be mounted in several places at once, such as in presenter mode and in export/print mode, so an `id` would not be unique in the page. The `js-` prefix is only a convention that keeps these hook classes apart from styling classes such as UnoCSS utilities; any class name works.
+
+On a code block, set the class through Slidev's code block options, such as `{*}{class:'js-code'}`.
 
 #### Snap to a line of a code block
 
 A line specifier `{n}` after the selector snaps to a line of the code block the selector matches, instead of to the code block as a whole. Lines are counted from `1`, the same way Slidev's own [line highlighting](https://sli.dev/features/line-highlighting) counts them.
 
 ````md
-```js {*}{'data-id':'code'}
+```js {*}{class:'js-code'}
 for (const item of items) {
   console.log(item);
 }
 ```
 
-<FancyArrow from="[data-id=note]@left" to="[data-id=code]{2}@right" />
+<FancyArrow from=".js-note@left" to=".js-code{2}@right" />
 ````
 
 `{n-m}` snaps to the box that covers a range of lines, and `{n,m-o}` takes several lines or ranges at once.
 
 ```html
-<FancyArrow to="[data-id=code]{2-4}" from="(500, 300)" />
-<FancyArrow to="[data-id=code]{1,3-4}" from="(500, 300)" />
+<FancyArrow to=".js-code{2-4}" from="(500, 300)" />
+<FancyArrow to=".js-code{1,3-4}" from="(500, 300)" />
 ```
 
 A line specifier on its own takes the first code block on the slide, which is all a slide with a single code block needs.
@@ -82,7 +84,7 @@ A line specifier on its own takes the first code block on the slide, which is al
 The long form is `line1` and `line2`, alongside `q1`/`q2` and `pos1`/`pos2`.
 
 ```html
-<FancyArrow q2="[data-id=code]" line2="2" pos2="right" x1="500" y1="300" />
+<FancyArrow q2=".js-code" line2="2" pos2="right" x1="500" y1="300" />
 ```
 
 #### Define the snapped elements via `tail` and `head` slots
@@ -148,7 +150,7 @@ The dash pattern scales with `width`, and applies to the line only so that the a
 Set `z-index` with a class or inline style on `<FancyArrow>` to draw the arrow above or below other positioned elements. The arrow's SVG and its label both inherit the wrapper's `z-index`, so the label stays on top of the line.
 
 ```html
-<FancyArrow from="[data-id=anchor1]" to="[data-id=anchor2]" class="z-15" />
+<FancyArrow from=".js-anchor1" to=".js-anchor2" class="z-15" />
 <FancyArrow from="(100, 200)" to="(300, 400)" style="z-index: 15" />
 ```
 
