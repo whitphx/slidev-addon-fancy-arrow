@@ -1,5 +1,11 @@
 # slidev-addon-fancy-arrow
 
+## 0.20.5
+
+### Patch Changes
+
+- [#501](https://github.com/whitphx/slidev-addon-fancy-arrow/pull/501) [`607d9c5`](https://github.com/whitphx/slidev-addon-fancy-arrow/commit/607d9c5d9f65322f16d81fa608d139c1d85b2993) Thanks [@MurzNN](https://github.com/MurzNN)! - Let a `z-index` set on `<FancyArrow>` with a class or inline style decide how the arrow stacks against other positioned elements. The arrow's SVG and its label both inherit it, so the label stays on top of the line.
+
 ## 0.20.4
 
 ### Patch Changes
