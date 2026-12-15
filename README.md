@@ -50,7 +50,7 @@ See also: https://sli.dev/guide/theme-addon#use-addon
 
 The selector can be any valid CSS selector, and the target element is searched within the slide that contains the `<FancyArrow>`.
 
-`data-id` is preferred to `id` because the same slide can be mounted in several places at once, such as in presenter mode and in export/print mode, so an `id` would not be unique in the page.
+`data-id` is preferred to `id` because the same slide can be mounted in several places at once, such as in presenter mode and in export/print mode, so an `id` would not be unique in the page. A class works just as well if you prefer a shorter selector, such as `class="anchor1"` with `from=".anchor1"`, as long as its name does not clash with a UnoCSS utility.
 
 #### Snap to a line of a code block
 
