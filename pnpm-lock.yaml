@@ -13,7 +13,7 @@ importers:
     dependencies:
       '@slidev/client':
         specifier: ^51.0.0 || ^52.0.0 || ^53.0.0
-        version: 53.0.0(@nuxt/kit@3.19.3)(@oxc-project/types@0.153.0)(@vue/compiler-sfc@3.5.47)(cac@7.0.0)(crossws@0.4.15(srvx@1.0.5))(esbuild@0.27.7)(lightningcss@1.33.0)(markdown-it-async@2.2.0)(markdown-it@14.3.3)(oxc-parser@0.150.0)(rolldown@1.4.0)(rollup@4.59.0)(srvx@1.0.5)(vite@8.4.3(@types/node@26.2.0)(esbuild@0.27.7)(jiti@2.7.0)(yaml@2.9.1))
+        version: 53.0.0(@nuxt/kit@3.19.3)(@oxc-project/types@0.153.0)(@vue/compiler-sfc@3.5.47)(cac@7.0.0)(crossws@0.4.15(srvx@1.0.5))(esbuild@0.27.7)(lightningcss@1.33.0)(markdown-it-async@2.2.0)(markdown-it@14.3.4)(oxc-parser@0.150.0)(rolldown@1.4.0)(rollup@4.59.0)(srvx@1.0.5)(vite@8.4.3(@types/node@26.2.0)(esbuild@0.27.7)(jiti@2.7.0)(yaml@2.9.1))
       roughjs:
         specifier: ^4.6.6
         version: 4.6.6
@@ -29,7 +29,7 @@ importers:
         version: 1.2.41
       '@slidev/cli':
         specifier: ^53.3.1
-        version: 53.3.1(@nuxt/kit@3.19.3)(@oxc-project/types@0.153.0)(@types/markdown-it@14.1.2)(@types/node@26.2.0)(@vue/compiler-sfc@3.5.47)(cac@7.0.0)(crossws@0.4.15(srvx@1.0.5))(esbuild@0.27.7)(lightningcss@1.33.0)(markdown-it-async@2.2.0)(markdown-it@14.3.3)(oxc-parser@0.150.0)(postcss@8.5.35)(rolldown@1.4.0)(rollup@4.59.0)(srvx@1.0.5)
+        version: 53.3.1(@nuxt/kit@3.19.3)(@oxc-project/types@0.153.0)(@types/markdown-it@14.1.2)(@types/node@26.2.0)(@vue/compiler-sfc@3.5.47)(cac@7.0.0)(crossws@0.4.15(srvx@1.0.5))(esbuild@0.27.7)(lightningcss@1.33.0)(markdown-it-async@2.2.0)(markdown-it@14.3.4)(oxc-parser@0.150.0)(postcss@8.5.35)(rolldown@1.4.0)(rollup@4.59.0)(srvx@1.0.5)
       '@slidev/theme-default':
         specifier: latest
         version: 0.25.0
@@ -43,8 +43,8 @@ importers:
         specifier: ^17.7.0
         version: 17.7.0
       markdown-it:
-        specifier: ^14.3.3
-        version: 14.3.3
+        specifier: ^14.3.4
+        version: 14.3.4
       oxfmt:
         specifier: ^0.83.0
         version: 0.83.0
@@ -3396,6 +3396,9 @@ packages:
   linkify-it@5.0.2:
     resolution: {integrity: sha512-ONTm2jCMAVZjgQa/Fy1kScXsuOoF5NPTsoFBdE1KVIZ2vAh/r9+Bqo+0jINCBYnavTPQZz38QzFTme79ENoN3Q==}
 
+  linkify-it@5.0.4:
+    resolution: {integrity: sha512-LQa75vMl41qm+x6IfNJ36KR9eQwd+aKPJXe7CD1o2OWJvcWdSgN82g6uIO9JA4Z0z6jn5OLe70tcWUP/5OaLlg==}
+
   linkify-it@6.1.0:
     resolution: {integrity: sha512-wJ/TwpSDTLepCrQoYWYIExIKg5Zchex2Nn5yk2mFnB+6PtdkHtyLx742md9csRjjOnGkKIS/RrbY7l8D6gT9Vw==}
 
@@ -3461,8 +3464,8 @@ packages:
     peerDependencies:
       markdown-it: '>= 13.0.0'
 
-  markdown-it@14.3.3:
-    resolution: {integrity: sha512-L//tDAkjTjJCU6pBUSBTgs3Kg4InVaZuUZog/b6V12UKhcDQ7S78877ibbCanRExwPuYP1CZD7Gd2dxSy1GXRg==}
+  markdown-it@14.3.4:
+    resolution: {integrity: sha512-vUEFS8bf/dNIJm63whqq0fMbyOBtNkzyaph7AGs3TD5Mv7NHxWNw6FnG7lpHozWUVlG4gHKnZSI9ldUPDaDPHw==}
     hasBin: true
 
   markdown-it@15.0.2:
@@ -5163,11 +5166,11 @@ snapshots:
       fast-wrap-ansi: 0.2.2
       sisteransi: 2.0.0
 
-  '@comark/markdown-it@0.4.0(@types/markdown-it@14.1.2)(markdown-it@14.3.3)':
+  '@comark/markdown-it@0.4.0(@types/markdown-it@14.1.2)(markdown-it@14.3.4)':
     dependencies:
       '@types/markdown-it': 14.1.2
       js-yaml: 4.3.2
-      markdown-it: 14.3.3
+      markdown-it: 14.3.4
 
   '@devframes/hub@1.2.3(crossws@0.4.15(srvx@1.0.5))(devframe@1.3.2(cac@7.0.0)(srvx@1.0.5))':
     dependencies:
@@ -5371,14 +5374,14 @@ snapshots:
   '@mdit-vue/plugin-component@3.0.2':
     dependencies:
       '@types/markdown-it': 14.1.2
-      markdown-it: 14.3.3
+      markdown-it: 14.3.4
 
   '@mdit-vue/plugin-frontmatter@3.0.2':
     dependencies:
       '@mdit-vue/types': 3.0.2
       '@types/markdown-it': 14.1.2
       gray-matter: 4.0.3
-      markdown-it: 14.3.3
+      markdown-it: 14.3.4
 
   '@mdit-vue/types@3.0.2': {}
 
@@ -6029,11 +6032,11 @@ snapshots:
 
   '@shikijs/vscode-textmate@10.1.0': {}
 
-  '@slidev/cli@53.3.1(@nuxt/kit@3.19.3)(@oxc-project/types@0.153.0)(@types/markdown-it@14.1.2)(@types/node@26.2.0)(@vue/compiler-sfc@3.5.47)(cac@7.0.0)(crossws@0.4.15(srvx@1.0.5))(esbuild@0.27.7)(lightningcss@1.33.0)(markdown-it-async@2.2.0)(markdown-it@14.3.3)(oxc-parser@0.150.0)(postcss@8.5.35)(rolldown@1.4.0)(rollup@4.59.0)(srvx@1.0.5)':
+  '@slidev/cli@53.3.1(@nuxt/kit@3.19.3)(@oxc-project/types@0.153.0)(@types/markdown-it@14.1.2)(@types/node@26.2.0)(@vue/compiler-sfc@3.5.47)(cac@7.0.0)(crossws@0.4.15(srvx@1.0.5))(esbuild@0.27.7)(lightningcss@1.33.0)(markdown-it-async@2.2.0)(markdown-it@14.3.4)(oxc-parser@0.150.0)(postcss@8.5.35)(rolldown@1.4.0)(rollup@4.59.0)(srvx@1.0.5)':
     dependencies:
       '@antfu/ni': 30.6.0
       '@antfu/utils': 9.3.0
-      '@comark/markdown-it': 0.4.0(@types/markdown-it@14.1.2)(markdown-it@14.3.3)
+      '@comark/markdown-it': 0.4.0(@types/markdown-it@14.1.2)(markdown-it@14.3.4)
       '@iconify-json/carbon': 1.2.30
       '@iconify-json/ph': 1.2.2
       '@iconify-json/svg-spinners': 1.2.4
@@ -6044,7 +6047,7 @@ snapshots:
       '@shikijs/markdown-it': 4.6.1(markdown-it-async@2.2.0)
       '@shikijs/twoslash': 4.6.1(typescript@6.0.3)
       '@shikijs/vitepress-twoslash': 4.6.1(@nuxt/kit@3.19.3)(typescript@6.0.3)
-      '@slidev/client': 53.3.1(@nuxt/kit@3.19.3)(@oxc-project/types@0.153.0)(@vue/compiler-sfc@3.5.47)(cac@7.0.0)(crossws@0.4.15(srvx@1.0.5))(esbuild@0.27.7)(lightningcss@1.33.0)(markdown-it-async@2.2.0)(markdown-it@14.3.3)(oxc-parser@0.150.0)(rolldown@1.4.0)(rollup@4.59.0)(srvx@1.0.5)(vite@8.4.3(@types/node@26.2.0)(esbuild@0.27.7)(jiti@2.7.0)(yaml@2.9.1))
+      '@slidev/client': 53.3.1(@nuxt/kit@3.19.3)(@oxc-project/types@0.153.0)(@vue/compiler-sfc@3.5.47)(cac@7.0.0)(crossws@0.4.15(srvx@1.0.5))(esbuild@0.27.7)(lightningcss@1.33.0)(markdown-it-async@2.2.0)(markdown-it@14.3.4)(oxc-parser@0.150.0)(rolldown@1.4.0)(rollup@4.59.0)(srvx@1.0.5)(vite@8.4.3(@types/node@26.2.0)(esbuild@0.27.7)(jiti@2.7.0)(yaml@2.9.1))
       '@slidev/parser': 53.3.1(@nuxt/kit@3.19.3)(@oxc-project/types@0.153.0)(@vue/compiler-sfc@3.5.47)(cac@7.0.0)(crossws@0.4.15(srvx@1.0.5))(esbuild@0.27.7)(markdown-it-async@2.2.0)(rolldown@1.4.0)(rollup@4.59.0)(srvx@1.0.5)(typescript@6.0.3)(vite@8.4.3(@types/node@26.2.0)(esbuild@0.27.7)(jiti@2.7.0)(yaml@2.9.1))
       '@slidev/types': 53.3.1(@nuxt/kit@3.19.3)(@oxc-project/types@0.153.0)(@vue/compiler-sfc@3.5.47)(cac@7.0.0)(crossws@0.4.15(srvx@1.0.5))(esbuild@0.27.7)(markdown-it-async@2.2.0)(rolldown@1.4.0)(rollup@4.59.0)(srvx@1.0.5)(typescript@6.0.3)(vite@8.4.3(@types/node@26.2.0)(esbuild@0.27.7)(jiti@2.7.0)(yaml@2.9.1))
       '@unocss/extractor-mdc': 66.14.0
@@ -6067,7 +6070,7 @@ snapshots:
       magic-string-stack: 2.0.0
       markdown-exit: 2.1.3
       markdown-it-footnote: 4.0.0
-      markdown-it-github-alerts: 1.0.1(markdown-it@14.3.3)
+      markdown-it-github-alerts: 1.0.1(markdown-it@14.3.4)
       mlly: 1.8.2
       monaco-editor: 0.58.0
       obug: 3.0.0
@@ -6152,7 +6155,7 @@ snapshots:
       - unloader
       - webpack
 
-  '@slidev/client@53.0.0(@nuxt/kit@3.19.3)(@oxc-project/types@0.153.0)(@vue/compiler-sfc@3.5.47)(cac@7.0.0)(crossws@0.4.15(srvx@1.0.5))(esbuild@0.27.7)(lightningcss@1.33.0)(markdown-it-async@2.2.0)(markdown-it@14.3.3)(oxc-parser@0.150.0)(rolldown@1.4.0)(rollup@4.59.0)(srvx@1.0.5)(vite@8.4.3(@types/node@26.2.0)(esbuild@0.27.7)(jiti@2.7.0)(yaml@2.9.1))':
+  '@slidev/client@53.0.0(@nuxt/kit@3.19.3)(@oxc-project/types@0.153.0)(@vue/compiler-sfc@3.5.47)(cac@7.0.0)(crossws@0.4.15(srvx@1.0.5))(esbuild@0.27.7)(lightningcss@1.33.0)(markdown-it-async@2.2.0)(markdown-it@14.3.4)(oxc-parser@0.150.0)(rolldown@1.4.0)(rollup@4.59.0)(srvx@1.0.5)(vite@8.4.3(@types/node@26.2.0)(esbuild@0.27.7)(jiti@2.7.0)(yaml@2.9.1))':
     dependencies:
       '@antfu/utils': 9.3.0
       '@fix-webm-duration/fix': 1.0.1
@@ -6182,7 +6185,7 @@ snapshots:
       fuse.js: 7.5.0
       katex: 0.18.10
       lz-string: 1.5.0
-      markdown-it-github-alerts: 1.0.1(markdown-it@14.3.3)
+      markdown-it-github-alerts: 1.0.1(markdown-it@14.3.4)
       mermaid: 12.2.0
       monaco-editor: 0.56.0
       nanotar: 0.3.0
@@ -6233,7 +6236,7 @@ snapshots:
       - vite
       - webpack
 
-  '@slidev/client@53.3.1(@nuxt/kit@3.19.3)(@oxc-project/types@0.153.0)(@vue/compiler-sfc@3.5.47)(cac@7.0.0)(crossws@0.4.15(srvx@1.0.5))(esbuild@0.27.7)(lightningcss@1.33.0)(markdown-it-async@2.2.0)(markdown-it@14.3.3)(oxc-parser@0.150.0)(rolldown@1.4.0)(rollup@4.59.0)(srvx@1.0.5)(vite@8.4.3(@types/node@26.2.0)(esbuild@0.27.7)(jiti@2.7.0)(yaml@2.9.1))':
+  '@slidev/client@53.3.1(@nuxt/kit@3.19.3)(@oxc-project/types@0.153.0)(@vue/compiler-sfc@3.5.47)(cac@7.0.0)(crossws@0.4.15(srvx@1.0.5))(esbuild@0.27.7)(lightningcss@1.33.0)(markdown-it-async@2.2.0)(markdown-it@14.3.4)(oxc-parser@0.150.0)(rolldown@1.4.0)(rollup@4.59.0)(srvx@1.0.5)(vite@8.4.3(@types/node@26.2.0)(esbuild@0.27.7)(jiti@2.7.0)(yaml@2.9.1))':
     dependencies:
       '@antfu/utils': 9.3.0
       '@fix-webm-duration/fix': 1.0.1
@@ -6264,7 +6267,7 @@ snapshots:
       fuse.js: 7.5.0
       katex: 0.19.1
       lz-string: 1.5.0
-      markdown-it-github-alerts: 1.0.1(markdown-it@14.3.3)
+      markdown-it-github-alerts: 1.0.1(markdown-it@14.3.4)
       mermaid: 12.4.1
       monaco-editor: 0.58.0
       nanotar: 0.3.0
@@ -8380,6 +8383,10 @@ snapshots:
     dependencies:
       uc.micro: 2.1.0
 
+  linkify-it@5.0.4:
+    dependencies:
+      uc.micro: 2.1.0
+
   linkify-it@6.1.0:
     dependencies:
       uc.micro: 3.0.0
@@ -8464,20 +8471,20 @@ snapshots:
   markdown-it-async@2.2.0:
     dependencies:
       '@types/markdown-it': 14.1.2
-      markdown-it: 14.3.3
+      markdown-it: 14.3.4
     optional: true
 
   markdown-it-footnote@4.0.0: {}
 
-  markdown-it-github-alerts@1.0.1(markdown-it@14.3.3):
+  markdown-it-github-alerts@1.0.1(markdown-it@14.3.4):
     dependencies:
-      markdown-it: 14.3.3
+      markdown-it: 14.3.4
 
-  markdown-it@14.3.3:
+  markdown-it@14.3.4:
     dependencies:
       argparse: 2.0.1
       entities: 4.5.0
-      linkify-it: 5.0.2
+      linkify-it: 5.0.4
       mdurl: 2.1.0
       punycode.js: 2.3.1
       uc.micro: 2.1.0
